@@ -1,0 +1,132 @@
+# Stap 4: Pushen en pullen
+
+- **Push** = je lokale commits naar GitHub sturen.
+- **Pull** = commits die op GitHub staan (maar nog niet bij jou) ophalen en samenvoegen met je werk.
+
+```
+   jouw computer                              GitHub
+  ┌──────────────┐      git push  ──────►   ┌──────────────┐
+  │  A─B─C─D─E   │                          │  A─B─C─D─E   │
+  └──────────────┘   ◄──────  git pull      └──────────────┘
+```
+
+In een team doet iedereen dit de hele dag door: je pullt het werk van de anderen binnen en pusht je eigen werk.
+
+## 4.1 Push je commits
+
+```bash
+git push
+```
+
+In VS Code: klik in **Source Control** op **Sync Changes** (of op de wolk/pijltjes onderaan in de blauwe statusbalk).
+
+> 💡 **Sync Changes** in VS Code doet eigenlijk eerst een pull en daarna een push.
+
+Krijg je een venster om je aan te melden bij GitHub? Volg de stappen in de browser. Dat hoeft maar één keer.
+
+## 4.2 Controleer op GitHub
+
+1. Ga naar je repository op github.com en vernieuw de pagina.
+2. Open `oefensite/index.html`: je naam staat erin.
+3. Klik bovenaan de bestandenlijst op het aantal **commits** (het klokje). Je ziet jouw commits met je boodschappen.
+
+En lokaal:
+
+```bash
+git status
+```
+
+```
+Your branch is up to date with 'origin/main'.
+```
+
+## 4.3 Iets wijzigen op GitHub
+
+Stel dat een groepsgenoot iets aanpast en pusht. Dat simuleren we door rechtstreeks op GitHub te werken.
+
+1. Open op github.com het bestand `oefensite/style.css`.
+2. Klik rechtsboven op het **potloodje** (Edit this file).
+3. Wijzig in `footer` de `font-size` van `0.875rem` naar `1rem`.
+4. Klik op de groene knop **Commit changes...**.
+5. Vul als boodschap in: `Maak footertekst groter` en klik op **Commit changes**.
+
+Nu staat er op GitHub een commit die jij lokaal nog niet hebt.
+
+## 4.4 Pull de wijziging binnen
+
+Kijk eerst lokaal in `style.css`: daar staat nog `0.875rem`.
+
+```bash
+git pull
+```
+
+Git haalt de nieuwe commit op en past je bestand aan. Open `style.css` opnieuw: nu staat er `1rem`.
+
+```bash
+git log --oneline
+```
+
+De commit *Maak footertekst groter* staat bovenaan.
+
+## 4.5 Wat als je allebei iets wijzigt, maar in verschillende regels?
+
+1. Op GitHub: pas in `oefensite/index.html` de `<title>` aan van `Fanpagina` naar `Fanpagina | Home`. Commit op GitHub.
+2. Lokaal (**zonder eerst te pullen!**): voeg in `index.html` onderaan de nieuwslijst nog een `<li>` toe. Sla op en commit:
+
+   ```bash
+   git add .
+   git commit -m "Voeg tweede nieuwtje toe"
+   ```
+
+3. Probeer te pushen:
+
+   ```bash
+   git push
+   ```
+
+   Git weigert:
+
+   ```
+   ! [rejected]        main -> main (fetch first)
+   error: failed to push some refs
+   hint: Updates were rejected because the remote contains work that you do not have locally.
+   ```
+
+   Dat is een beveiliging: GitHub heeft werk dat jij nog niet hebt. Je mag dat niet zomaar overschrijven.
+
+4. Pull dus eerst:
+
+   ```bash
+   git pull
+   ```
+
+   Omdat jullie in **verschillende regels** werkten, voegt git alles automatisch samen. Er opent mogelijk een editor met een boodschap zoals `Merge branch 'main' of https://github.com/...`.
+   - Opent die in VS Code: sluit het tabblad.
+   - Opent die in de terminal (vim): typ `:wq` en druk op Enter.
+
+5. Nu lukt het wel:
+
+   ```bash
+   git push
+   ```
+
+Bekijk het resultaat:
+
+```bash
+git log --oneline --graph
+```
+
+Je ziet hoe twee lijnen samenkomen in een **merge commit**.
+
+## Gouden regel
+
+> **Pull voor je begint te werken, en pull voor je pusht.**
+
+## ✅ Checkpoint
+
+- [ ] Je commits staan op GitHub
+- [ ] Je hebt een wijziging van GitHub binnengehaald met `git pull`
+- [ ] Je hebt een geweigerde push opgelost door eerst te pullen
+- [ ] `git status` toont `up to date with 'origin/main'`
+
+➡️ Ga verder naar [Stap 5: Een merge conflict oplossen](05-merge-conflict.md)

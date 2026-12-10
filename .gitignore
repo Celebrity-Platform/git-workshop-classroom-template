@@ -1,0 +1,8 @@
+# Systeembestanden die niet in de repository horen
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Persoonlijke editorinstellingen
+.vscode/*
+!.vscode/extensions.json
