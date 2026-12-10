@@ -17,19 +17,19 @@ Na deze workshop kan je:
 ## Hoe werk je deze workshop door?
 
 1. Open deze map in VS Code.
-2. Open de map `workshop/` en werk de stappen **in volgorde** af.
-3. Tip: klik met de rechtermuisknop op een `.md`-bestand en kies **Open Preview** (of `Ctrl+Shift+V`, op Mac `Cmd+Shift+V`) om het mooi opgemaakt te lezen. Zet de preview naast je code met `Ctrl+K V` (Mac: `Cmd+K V`).
+2. Open de map `instructies/` en werk de stappen **in volgorde** af.
+3. De instructies zijn `.md`-bestanden (markdown). In deze map openen ze automatisch als mooi opgemaakte tekst. Wil je toch de ruwe tekst zien? Klik met de rechtermuisknop op het bestand en kies **Open With… → Text Editor**.
 
 | Stap | Bestand | Onderwerp |
 |------|---------|-----------|
-| 1 | [01-voorbereiding.md](workshop/01-voorbereiding.md) | Git installeren en instellen |
-| 2 | [02-clonen.md](workshop/02-clonen.md) | Je repository naar je computer halen |
-| 3 | [03-committen.md](workshop/03-committen.md) | Wijzigingen bewaren met commits |
-| 4 | [04-pushen-en-pullen.md](workshop/04-pushen-en-pullen.md) | Werk delen met GitHub en ophalen |
-| 5 | [05-merge-conflict.md](workshop/05-merge-conflict.md) | Bewust een conflict maken en oplossen |
-| 6 | [06-branches.md](workshop/06-branches.md) | Werken in een aparte branch |
-| 7 | [07-pull-request-en-branch-conflict.md](workshop/07-pull-request-en-branch-conflict.md) | Pull request en conflict tussen branches |
-| 8 | [08-samenwerken-in-projectweek.md](workshop/08-samenwerken-in-projectweek.md) | Afspraken om vlot samen te werken |
+| 1 | [01-voorbereiding.md](instructies/01-voorbereiding.md) | Git installeren en instellen |
+| 2 | [02-clonen.md](instructies/02-clonen.md) | Je repository naar je computer halen |
+| 3 | [03-committen.md](instructies/03-committen.md) | Wijzigingen bewaren met commits |
+| 4 | [04-pushen-en-pullen.md](instructies/04-pushen-en-pullen.md) | Werk delen met GitHub en ophalen |
+| 5 | [05-merge-conflict.md](instructies/05-merge-conflict.md) | Bewust een conflict maken en oplossen |
+| 6 | [06-branches.md](instructies/06-branches.md) | Werken in een aparte branch |
+| 7 | [07-pull-request-en-branch-conflict.md](instructies/07-pull-request-en-branch-conflict.md) | Pull request en conflict tussen branches |
+| 8 | [08-samenwerken-in-projectweek.md](instructies/08-samenwerken-in-projectweek.md) | Afspraken om vlot samen te werken |
 
 Hou de [cheat sheet](cheat-sheet.md) open naast je: daar staan alle commando's op één pagina.
 
@@ -39,7 +39,7 @@ Hou de [cheat sheet](cheat-sheet.md) open naast je: daar staan alle commando's o
 git-workshop/
 ├── README.md            dit bestand
 ├── cheat-sheet.md       alle commando's op een rij
-├── workshop/            de stappen van de workshop
+├── instructies/         de stappen van de workshop
 └── oefensite/           een mini-website om mee te experimenteren
     ├── index.html
     └── style.css
