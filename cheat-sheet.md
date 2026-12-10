@@ -65,4 +65,3 @@ git config --global init.defaultBranch main
 - Kort en concreet, in de gebiedende wijs: *Voeg navigatie toe*, *Pas kleur van knoppen aan*.
 - Eén commit per logische stap, niet één commit per dag.
 - Niet: *update*, *fix*, *asdf*, *laatste versie echt*.
-
