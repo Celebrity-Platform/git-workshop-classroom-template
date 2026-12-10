@@ -6,3 +6,4 @@ desktop.ini
 # Persoonlijke editorinstellingen
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
