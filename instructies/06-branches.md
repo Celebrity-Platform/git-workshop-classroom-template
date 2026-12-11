@@ -129,6 +129,10 @@ De branch heeft zijn werk gedaan:
 git branch -d nieuwe-sectie
 ```
 
+## 🎮 Extra: oefen branches visueel
+
+Wil je beter snappen wat er gebeurt bij `git switch`, `git commit` en `git merge`? Op [learngitbranching.js.org](https://learngitbranching.js.org) typ je git-commando's en zie je meteen hoe de branches in je geschiedenis veranderen. Begin bij **Introduction Sequence**.
+
 ## ✅ Checkpoint
 
 - [ ] Je hebt een branch gemaakt, er commits in gezet en ertussen gewisseld
