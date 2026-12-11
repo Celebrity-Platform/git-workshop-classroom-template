@@ -69,7 +69,7 @@ Controleer:
 git log --oneline
 ```
 
-Je nieuwe commit staat bovenaan. 🎉
+Je nieuwe commit staat bovenaan. 
 
 ## 3.5 Een tweede commit, met een nieuw bestand
 

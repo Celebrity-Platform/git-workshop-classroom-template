@@ -38,15 +38,7 @@ Elke keer dat je aan een onderdeel begint:
 7. git switch main en git pull       ← iedereen haalt de merge binnen
 ```
 
-Liever via VS Code? Dezelfde cyclus:
-
-1. Klik linksonder op de branchnaam en kies `main`.
-2. **Source Control** > **···** > **Pull**.
-3. Klik linksonder op `main` > **Create new branch...**
-4. Werk, klik in **Source Control** op **+**, typ een boodschap en klik op **Commit**.
-5. Klik op **Publish Branch** (daarna volstaat **Sync Changes**).
-6. Pull request op GitHub.
-7. Linksonder terug naar `main` en **···** > **Pull**.
+Werk je liever met de knoppen in VS Code? Kijk dan [onderaan](#hetzelfde-in-vs-code).
 
 ## 8.4 Afspraken die conflicten beperken (groep)
 
@@ -75,6 +67,20 @@ Laat zien dat je alles beheerst. Werk in je oefenrepository:
 5. Los het conflict op, merge de pull request en zorg dat je lokale `main` gelijk staat met GitHub.
 
 Als je klaar bent, toon je `git log --oneline --graph --all` aan je docent.
+
+## Hetzelfde in VS Code
+
+De werkcyclus uit 8.3 kan je ook volledig met knoppen in VS Code doen:
+
+| Stap | In de terminal | In VS Code |
+| --- | --- | --- |
+| 1 | `git switch main` | Klik linksonder in de blauwe statusbalk op de naam van de branch en kies `main`. |
+| 2 | `git pull` | Klik in **Source Control** op **···** (rechtsboven in het paneel) > **Pull**. |
+| 3 | `git switch -c naam-onderdeel` | Klik linksonder op `main`, kies **Create new branch...** en typ de naam. |
+| 4 | `git add` en `git commit` | Klik op het **+** naast **Changes**, typ een boodschap en klik op **Commit**. |
+| 5 | `git push -u origin naam-onderdeel` | Klik op **Publish Branch**. Daarna volstaat **Sync Changes**. |
+| 6 | Pull request op GitHub | Pull request op GitHub. |
+| 7 | `git switch main` en `git pull` | Linksonder terug naar `main`, daarna **···** > **Pull**. |
 
 ## ✅ Checkpoint
 
