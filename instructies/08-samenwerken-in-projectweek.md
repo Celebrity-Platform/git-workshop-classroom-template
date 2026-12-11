@@ -38,6 +38,16 @@ Elke keer dat je aan een onderdeel begint:
 7. git switch main en git pull       ← iedereen haalt de merge binnen
 ```
 
+Liever via VS Code? Dezelfde cyclus:
+
+1. Klik linksonder op de branchnaam en kies `main`.
+2. **Source Control** > **···** > **Pull**.
+3. Klik linksonder op `main` > **Create new branch...**
+4. Werk, klik in **Source Control** op **+**, typ een boodschap en klik op **Commit**.
+5. Klik op **Publish Branch** (daarna volstaat **Sync Changes**).
+6. Pull request op GitHub.
+7. Linksonder terug naar `main` en **···** > **Pull**.
+
 ## 8.4 Afspraken die conflicten beperken (groep)
 
 Spreek in je groep af:

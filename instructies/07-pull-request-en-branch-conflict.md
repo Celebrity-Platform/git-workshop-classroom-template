@@ -17,6 +17,8 @@ git pull
 git switch -c footer-socials
 ```
 
+In VS Code: klik linksonder op de naam van de branch en kies `main`. Haal de nieuwste versie binnen met **···** > **Pull** in **Source Control**. Klik daarna opnieuw linksonder op `main`, kies **Create new branch...** en typ `footer-socials`.
+
 Vervang in `oefensite/index.html` de inhoud van de `<footer>` door:
 
 ```html
@@ -30,6 +32,8 @@ Vervang in `oefensite/index.html` de inhoud van de `<footer>` door:
 git add .
 git commit -m "Voeg verwijzing naar sociale media toe in footer"
 ```
+
+In VS Code: open **Source Control**, klik op het **+** naast **Changes** (alles klaarzetten), typ de boodschap `Voeg verwijzing naar sociale media toe in footer` en klik op **Commit**.
 
 ### 7.2 Push de branch naar GitHub
 
@@ -69,6 +73,8 @@ git pull
 git branch -d footer-socials
 ```
 
+In VS Code: klik linksonder op de naam van de branch, kies `main` en kies dan in **Source Control** **···** > **Pull**. (De lokale branch verwijderen kan via het Command Palette: **Git: Delete Branch...**.)
+
 Je footer staat nu ook lokaal in `main`.
 
 ## Deel B: conflict tussen twee branches
@@ -90,6 +96,8 @@ git commit -m "Maak header lichtblauw"
 git push -u origin header-blauw
 ```
 
+In VS Code: maak de branch via de branchnaam linksonder (**Create new branch...**), commit via **Source Control** en klik daarna op **Publish Branch**.
+
 ### 7.7 Branch 2: roze header
 
 Vertrek opnieuw vanaf `main` (niet vanaf `header-blauw`!):
@@ -106,6 +114,8 @@ git add .
 git commit -m "Maak header roze"
 git push -u origin header-roze
 ```
+
+In VS Code: ga eerst linksonder terug naar `main`, maak dan de nieuwe branch, commit en klik op **Publish Branch**.
 
 ### 7.8 Merge de eerste pull request
 
@@ -124,6 +134,8 @@ git pull
 git switch header-roze
 git merge main
 ```
+
+In VS Code: wissel linksonder naar `main` en kies **···** > **Pull**. Wissel daarna naar `header-roze` en kies **···** > **Branch** > **Merge...** > `main`.
 
 ```
 Auto-merging oefensite/style.css
@@ -156,6 +168,8 @@ git commit -m "Los conflict in headerkleur op"
 git push
 ```
 
+In VS Code: klik in **Source Control** op het **+** naast `style.css` onder **Merge Changes**, klik op **Commit** en daarna op **Sync Changes**.
+
 ### 7.10 Merge de pull request alsnog
 
 Ga terug naar de pull request van `header-roze` op GitHub en vernieuw de pagina. Het conflict is weg. Merge de pull request en verwijder de branch.
@@ -167,6 +181,8 @@ git switch main
 git pull
 git branch -d header-blauw header-roze
 ```
+
+In VS Code: wissel linksonder naar `main` en kies **···** > **Pull**.
 
 Bekijk het hele verhaal van vandaag:
 

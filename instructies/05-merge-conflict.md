@@ -13,6 +13,8 @@ git pull
 git status
 ```
 
+In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**. Bij **Changes** in **Source Control** mag niets meer staan.
+
 Je moet `up to date` en `working tree clean` zien. Zo niet: commit of pull eerst.
 
 ## 5.2 Wijzig een regel op GitHub (de "groepsgenoot")
@@ -50,6 +52,8 @@ Je moet `up to date` en `working tree clean` zien. Zo niet: commit of pull eerst
    git commit -m "Pas tagline lokaal aan"
    ```
 
+   In VS Code: open **Source Control**, klik op het **+** naast **Changes** (alles klaarzetten), typ de boodschap `Pas tagline lokaal aan` en klik op **Commit**.
+
 ## 5.4 Pull en kijk wat er gebeurt
 
 ```bash
@@ -61,6 +65,8 @@ Auto-merging oefensite/index.html
 CONFLICT (content): Merge conflict in oefensite/index.html
 Automatic merge failed; fix conflicts and then commit the result.
 ```
+
+In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**. VS Code meldt dat er conflicten zijn.
 
 Daar is het conflict. Kijk naar de status:
 
@@ -78,6 +84,8 @@ Unmerged paths:
 ```
 
 *Both modified*: jij en GitHub hebben allebei hetzelfde stuk aangepast.
+
+In VS Code staat het bestand in **Source Control** onder **Merge Changes**, met een **!**.
 
 ## 5.5 Lees de conflictmarkeringen
 
@@ -140,7 +148,7 @@ git commit
 
 Git heeft al een boodschap klaargezet (`Merge branch 'main' of ...`). Opent het in VS Code, sluit dan het tabblad. In vim typ je `:wq` en druk je op Enter, in nano druk je op `Ctrl+X`. Wil je liever geen editor, gebruik dan `git commit -m "Los conflict in tagline op"`.
 
-In VS Code kan je ook in **Source Control** op het **+** naast het bestand klikken en daarna op **Commit**.
+In VS Code: klik in **Source Control** op het **+** naast het bestand onder **Merge Changes**. Het tekstvak bevat al de merge-boodschap. Klik op **Commit**.
 
 Push tot slot:
 
@@ -148,20 +156,15 @@ Push tot slot:
 git push
 ```
 
+In VS Code: klik in **Source Control** op **Sync Changes**, of op **···** > **Push**.
+
 Bekijk de geschiedenis:
 
 ```bash
 git log --oneline --graph
 ```
 
-```
-*   7c1e0b2 Merge branch 'main' of https://github.com/...
-|\
-| * 3f9a2c1 Pas tagline aan op GitHub
-* | 9d4b8e7 Pas tagline lokaal aan
-|/
-* ...
-```
+![Merge na een conflict: jouw commit 'Pas tagline lokaal aan' en de commit 'Pas tagline aan op GitHub' komen samen in een merge commit, zoals git log --oneline --graph toont](img/git-merge-conflict.png)
 
 Twee lijnen die uit elkaar gingen en via de merge commit terug samenkomen.
 
@@ -172,7 +175,7 @@ Doe de oefening opnieuw, zelfstandig, met de koptekst `<h1>Fanpagina</h1>`:
 1. Op GitHub: verander de `<h1>` in `Fanpagina van` gevolgd door de naam van een celebrity naar keuze. Commit.
 2. Lokaal, zonder te pullen: verander de `<h1>` in iets anders en voeg op dezelfde regel een emoji toe. Commit.
 3. Pull, en los het conflict nu op door **zelf** een nieuwe regel te schrijven die het beste van beide versies combineert. Verwijder de markeringen.
-4. `git add`, `git commit`, `git push`.
+4. `git add`, `git commit`, `git push` (of in VS Code: **+**, **Commit**, **Sync Changes**).
 
 ## 5.9 Noodrem: merge afbreken
 
@@ -181,6 +184,8 @@ Weet je echt niet meer wat je aan het doen bent tijdens een conflict? Dan kan je
 ```bash
 git merge --abort
 ```
+
+In VS Code: open het Command Palette (`Ctrl+Shift+P`, Mac: `Cmd+Shift+P`) en kies **Git: Abort Merge**.
 
 Je project staat dan terug zoals vlak voor de `git pull`. Je kan daarna rustig opnieuw beginnen.
 

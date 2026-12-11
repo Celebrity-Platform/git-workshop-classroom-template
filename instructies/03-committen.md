@@ -6,18 +6,15 @@ Een **commit** is een momentopname van je project, met een korte boodschap die u
 
 Een wijziging gaat door drie zones:
 
-```
-  werkmap                 staging area               repository
-  (je bestanden)          (klaargezet)               (bewaarde commits)
-       │    git add            │    git commit            │
-       │ ────────────────────► │ ───────────────────────► │
-```
+![Van werkmap naar repository: met git add zet je een wijziging uit je werkmap klaar in de staging area, met git commit bewaar je die als commit in de repository](img/git-add-commit.png)
 
 1. **Werkmap**: je past een bestand aan en slaat op.
 2. **Staging area**: je kiest welke wijzigingen in de volgende commit komen (`git add`).
 3. **Repository**: je bewaart die selectie als commit (`git commit`).
 
 Waarom die tussenstap? Zo kan je bijvoorbeeld drie bestanden aanpassen maar er maar twee in één commit steken, omdat die bij elkaar horen.
+
+In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [onderaan](#hetzelfde-in-vs-code).
 
 ## 3.1 Pas een bestand aan
 
@@ -48,8 +45,6 @@ git diff
 
 Regels met `-` zijn weg, regels met `+` zijn nieuw. Druk op `q` om de weergave te sluiten.
 
-In VS Code: open **Source Control** en klik op `index.html`. Je ziet de oude en nieuwe versie naast elkaar.
-
 ## 3.3 Zet de wijziging klaar (stage)
 
 ```bash
@@ -62,15 +57,11 @@ Changes to be committed:
         modified:   oefensite/index.html
 ```
 
-In VS Code doe je hetzelfde door in **Source Control** op het **+** naast het bestand te klikken. Het bestand verhuist naar **Staged Changes**.
-
 ## 3.4 Maak de commit
 
 ```bash
 git commit -m "Vul mijn naam in op de fanpagina"
 ```
-
-In VS Code: typ de boodschap in het tekstvak boven in **Source Control** en klik op **Commit**.
 
 Controleer:
 
@@ -151,8 +142,6 @@ git status
 
 Het bestand staat nu terug onder **Untracked files** (nieuw bestand) of **Changes not staged for commit** (gewijzigd bestand). Je wijzigingen zijn **niet** weg: het bestand blijft gewoon in je werkmap staan, het zit alleen niet meer in de volgende commit.
 
-In VS Code: klik in **Source Control** bij **Staged Changes** op het **−** naast het bestand. Het verhuist terug naar **Changes**.
-
 💡 `git status` helpt je zelf: onder **Changes to be committed** staat de tip `(use "git restore --staged <file>..." to unstage)`.
 
 > ⚠️ Let op het verschil: `git restore --staged bestand` haalt een bestand uit de staging area en laat je wijzigingen staan. `git restore bestand` (zonder `--staged`, zie 3.8) gooit je wijzigingen in de werkmap **weg**.
@@ -179,8 +168,6 @@ Vuistregel: maak een commit telkens je een klein, afgerond stukje werk hebt. Lie
 git restore oefensite/index.html
 ```
 
-In VS Code: klik in **Source Control** op de pijl **Discard Changes** naast het bestand.
-
 Het bestand staat terug zoals bij je laatste commit.
 
 ## Belangrijk
@@ -194,6 +181,20 @@ git status
 ```
 Your branch is ahead of 'origin/main' by 3 commits.
 ```
+
+## Hetzelfde in VS Code
+
+Alles uit deze stap kan je ook met knoppen in VS Code doen, in het paneel **Source Control** (het icoon met drie bolletjes en lijntjes in de linkerbalk). Probeer het gerust na de workshop eens.
+
+| Wat | In de terminal | In VS Code |
+| --- | --- | --- |
+| Zien wat er veranderd is (3.2) | `git status` | De lijst onder **Changes** in **Source Control**. **M** = gewijzigd, **U** = nieuw bestand (untracked). |
+| Het verschil bekijken (3.2) | `git diff` | Klik op het bestand in **Source Control**. Je ziet de oude en nieuwe versie naast elkaar. |
+| Eén bestand klaarzetten (3.3) | `git add bestand` | Klik op het **+** naast het bestand. Het verhuist naar **Staged Changes**. |
+| Alles klaarzetten (3.6) | `git add .` | Klik op het **+** naast **Changes**. |
+| Committen (3.4) | `git commit -m "..."` | Typ de boodschap in het tekstvak bovenaan en klik op **Commit**. |
+| Bestand terug uit de staging area halen (3.6) | `git restore --staged bestand` | Klik bij **Staged Changes** op het **−** naast het bestand. |
+| Wijziging weggooien (3.8) | `git restore bestand` | Klik op de pijl **Discard Changes** naast het bestand. |
 
 ## ✅ Checkpoint
 

@@ -2,13 +2,11 @@
 
 Tot nu toe werkte je altijd op de branch `main`. Een **branch** is een aparte lijn in je geschiedenis waarin je kan experimenteren zonder `main` te storen. Lukt het, dan voeg je de branch terug samen (**merge**). Lukt het niet, dan gooi je de branch gewoon weg.
 
-```
-main:          A───B───────────E   (merge)
-                    \         /
-nieuwe-sectie:       C───────D
-```
+![Een branch: vanaf commit B op main splitst de branch nieuwe-sectie af met commits C en D, die via een merge in commit E terug samenkomen met main](img/git-branch2.png)
 
 Zo kan `main` altijd een werkende versie blijven, terwijl jij of je groepsgenoten aan nieuwe onderdelen werken.
+
+In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [onderaan](#hetzelfde-in-vs-code).
 
 ## 6.1 Bekijk je branches
 
@@ -20,7 +18,7 @@ git branch
 * main
 ```
 
-Het sterretje toont op welke branch je staat. In VS Code zie je dat ook linksonder in de blauwe statusbalk.
+Het sterretje toont op welke branch je staat.
 
 ## 6.2 Maak een nieuwe branch
 
@@ -31,8 +29,6 @@ git switch -c nieuwe-sectie
 `-c` betekent *create*: je maakt de branch en gaat er meteen op staan.
 
 > 💡 In oudere uitleg zie je soms `git checkout -b nieuwe-sectie`. Dat doet precies hetzelfde.
-
-In VS Code: klik linksonder op de naam van de branch (`main`), kies **Create new branch...** en typ de naam.
 
 Kies een duidelijke naam zonder spaties, bijvoorbeeld `navigatie`, `footer-socials` of `merch-overzicht`.
 
@@ -128,6 +124,20 @@ De branch heeft zijn werk gedaan:
 ```bash
 git branch -d nieuwe-sectie
 ```
+
+## Hetzelfde in VS Code
+
+Alles uit deze stap kan je ook met knoppen in VS Code doen. Probeer het gerust na de workshop eens.
+
+| Wat | In de terminal | In VS Code |
+| --- | --- | --- |
+| Zien op welke branch je staat (6.1) | `git branch` | Kijk linksonder in de blauwe statusbalk. |
+| Nieuwe branch maken (6.2) | `git switch -c nieuwe-sectie` | Klik linksonder op de naam van de branch, kies **Create new branch...** en typ de naam. |
+| Committen (6.3) | `git add .` en `git commit -m "..."` | Open **Source Control**, klik op het **+** naast **Changes**, typ de boodschap en klik op **Commit**. |
+| Wisselen van branch (6.4) | `git switch main` | Klik linksonder op de naam van de branch en kies de andere branch. |
+| Mergen in `main` (6.5) | `git switch main` en `git merge nieuwe-sectie` | Wissel linksonder naar `main`. Klik in **Source Control** op **···** > **Branch** > **Merge...** en kies `nieuwe-sectie`. |
+| Pushen (6.5) | `git push` | Klik in **Source Control** op **Sync Changes**, of op **···** > **Push**. |
+| Branch verwijderen (6.6) | `git branch -d nieuwe-sectie` | Open het Command Palette (`Ctrl+Shift+P`, Mac: `Cmd+Shift+P`) en kies **Git: Delete Branch...**. |
 
 ## 🎮 Extra: oefen branches visueel
 

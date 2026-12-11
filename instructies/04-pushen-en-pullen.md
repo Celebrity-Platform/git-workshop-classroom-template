@@ -3,14 +3,14 @@
 - **Push** = je lokale commits naar GitHub sturen.
 - **Pull** = commits die op GitHub staan (maar nog niet bij jou) ophalen en samenvoegen met je werk.
 
-```
-   jouw computer                              GitHub
-  ┌──────────────┐      git push  ──────►   ┌──────────────┐
-  │  A─B─C─D─E   │                          │  A─B─C─D─E   │
-  └──────────────┘   ◄──────  git pull      └──────────────┘
-```
+![Pushen en pullen: met git push stuur je je commits van je computer naar GitHub, met git pull haal je commits van GitHub binnen op je computer](img/git-push-pull.png)
 
 In een team doet iedereen dit de hele dag door: je pullt het werk van de anderen binnen en pusht je eigen werk.
+
+In VS Code push en pull je zo:
+
+- **Sync Changes** (knop in **Source Control**, of de pijltjes onderaan in de blauwe statusbalk): doet eerst een pull en daarna een push.
+- Alleen pullen of alleen pushen: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull** of **Push**.
 
 ## 4.1 Push je commits
 
@@ -19,8 +19,6 @@ git push
 ```
 
 In VS Code: klik in **Source Control** op **Sync Changes** (of op de wolk/pijltjes onderaan in de blauwe statusbalk).
-
-> 💡 **Sync Changes** in VS Code doet eigenlijk eerst een pull en daarna een push.
 
 Krijg je een venster om je aan te melden bij GitHub? Volg de stappen in de browser. Dat hoeft maar één keer.
 
@@ -60,6 +58,8 @@ Kijk eerst lokaal in `style.css`: daar staat nog `0.875rem`.
 git pull
 ```
 
+In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**.
+
 Git haalt de nieuwe commit op en past je bestand aan. Open `style.css` opnieuw: nu staat er `1rem`.
 
 ```bash
@@ -78,11 +78,15 @@ De commit *Maak footertekst groter* staat bovenaan.
    git commit -m "Voeg tweede nieuwtje toe"
    ```
 
+   In VS Code: open **Source Control**, klik op het **+** naast **Changes** (alles klaarzetten), typ de boodschap `Voeg tweede nieuwtje toe` en klik op **Commit**.
+
 3. Probeer te pushen:
 
    ```bash
    git push
    ```
+
+   In VS Code: gebruik hier **···** > **Push** en niet **Sync Changes**. Sync pullt eerst en dan zie je het probleem niet. VS Code toont een melding dat de push geweigerd is en stelt voor om eerst te pullen.
 
    Git weigert:
 
@@ -100,6 +104,8 @@ De commit *Maak footertekst groter* staat bovenaan.
    git pull
    ```
 
+   In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**.
+
    Omdat jullie in **verschillende regels** werkten, voegt git alles automatisch samen. Er opent mogelijk een editor met een boodschap zoals `Merge branch 'main' of https://github.com/...`.
    - Opent die in VS Code: sluit het tabblad. Pas dan gaat de terminal verder.
    - Opent die in de terminal (vim, je herkent het aan `~`-tekens onderaan): typ `:wq` en druk op Enter. Voer daarna alsnog de editor-instelling uit stap 1.3 uit.
@@ -110,6 +116,8 @@ De commit *Maak footertekst groter* staat bovenaan.
    ```bash
    git push
    ```
+
+   In VS Code: klik in **Source Control** op **Sync Changes**, of op **···** > **Push**.
 
 Bekijk het resultaat:
 
