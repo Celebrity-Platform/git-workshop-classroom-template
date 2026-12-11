@@ -31,14 +31,25 @@ Kies **één** van de twee manieren.
 
 ### Manier B: via de terminal
 
+Open een losse terminal: **Terminal** op een Mac, **Git Bash** op Windows. Nog nooit een terminal gebruikt? Lees dan eerst [1.6 Werken met de terminal](01-voorbereiding.md#16-werken-met-de-terminal).
+
+**Typ deze commando's, één per keer, en druk na elk commando op Enter.** Gebruik bij de eerste regel het pad naar **jouw** map uit 2.2, en bij de tweede regel **jouw** url uit 2.1. Het voorbeeld hieronder gaat uit van de map `Documents/projecten`.
+
 ```bash
-cd pad/naar/projecten
+cd Documents/projecten
 git clone https://github.com/naam-van-organisatie/naam-van-repository.git
 cd naam-van-repository
 code .
 ```
 
-`code .` opent de huidige map in VS Code. Werkt dat commando niet, open de map dan via **File > Open Folder**.
+Wat gebeurt er?
+
+1. `cd Documents/projecten` gaat naar de map uit 2.2. (In de terminal heet `Documenten` altijd `Documents`.)
+2. `git clone ...` downloadt je repository.
+3. `cd naam-van-repository` gaat de nieuwe map binnen. Die heeft dezelfde naam als je repository.
+4. `code .` opent die map in VS Code. Het puntje betekent "de map waar ik nu sta".
+
+Krijg je `command not found: code`? Kijk dan terug naar stap 1.3, of open de map via **File > Open Folder** in VS Code.
 
 ## 2.4 Kijk rond
 

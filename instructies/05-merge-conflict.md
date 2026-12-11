@@ -138,7 +138,7 @@ Maak de merge commit:
 git commit
 ```
 
-Git heeft al een boodschap klaargezet (`Merge branch 'main' of ...`). Sluit het tabblad in VS Code, of typ in vim `:wq` en druk op Enter. Wil je liever geen editor, gebruik dan `git commit -m "Los conflict in tagline op"`.
+Git heeft al een boodschap klaargezet (`Merge branch 'main' of ...`). Opent het in VS Code, sluit dan het tabblad. In vim typ je `:wq` en druk je op Enter, in nano druk je op `Ctrl+X`. Wil je liever geen editor, gebruik dan `git commit -m "Los conflict in tagline op"`.
 
 In VS Code kan je ook in **Source Control** op het **+** naast het bestand klikken en daarna op **Commit**.
 

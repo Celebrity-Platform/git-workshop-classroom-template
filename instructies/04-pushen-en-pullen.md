@@ -101,8 +101,9 @@ De commit *Maak footertekst groter* staat bovenaan.
    ```
 
    Omdat jullie in **verschillende regels** werkten, voegt git alles automatisch samen. Er opent mogelijk een editor met een boodschap zoals `Merge branch 'main' of https://github.com/...`.
-   - Opent die in VS Code: sluit het tabblad.
-   - Opent die in de terminal (vim): typ `:wq` en druk op Enter.
+   - Opent die in VS Code: sluit het tabblad. Pas dan gaat de terminal verder.
+   - Opent die in de terminal (vim, je herkent het aan `~`-tekens onderaan): typ `:wq` en druk op Enter. Voer daarna alsnog de editor-instelling uit stap 1.3 uit.
+   - Opent die in de terminal (nano, met sneltoetsen onderaan): druk op `Ctrl+X`.
 
 5. Nu lukt het wel:
 
