@@ -115,7 +115,7 @@ Met deze commando's kijk je rond en verplaats je je:
 
 Probeer ze eens uit: open een terminal, typ `pwd`, druk op Enter, typ dan `ls` en druk weer op Enter.
 
-> Let op: op een Nederlandstalige computer heet de map in Finder of Verkenner `Documenten`, maar in de terminal heet ze `Documents`. Hetzelfde geldt voor `Bureaublad` (`Desktop`) en `Downloads`.
+> Let op: op een Nederlandstalige computer heet de map in Finder of Verkenner `Documenten`, maar in de terminal heet ze `Documents`. Hetzelfde geldt voor `Bureaublad` (`Desktop`). Je projecten zet je trouwens niet in die mappen, maar in een map `projecten` rechtstreeks in je persoonlijke map (zie stap 2.2).
 
 ### Handige tips
 

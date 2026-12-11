@@ -13,9 +13,12 @@ Je krijgt een eigen repository op GitHub. Die staat eerst enkel online. Met **cl
 
 ## 2.2 Kies een vaste plek op je computer
 
-Maak een map waar al je projecten komen, bijvoorbeeld `Documenten/projecten`.
+Maak een map `projecten` **rechtstreeks in je persoonlijke map** (de map met je gebruikersnaam). Daar komen al je projecten.
 
-⚠️ Zet je repository **niet** in een map die gesynchroniseerd wordt met OneDrive, iCloud, Dropbox of Google Drive. Die diensten en git zitten elkaar in de weg en dat geeft rare fouten.
+- **Mac:** `/Users/jouwnaam/projecten`. In Finder vind je je persoonlijke map via **Ga > Thuismap** (`Cmd+Shift+H`).
+- **Windows:** `C:\Users\jouwnaam\projecten`. Typ in de adresbalk van Verkenner `%USERPROFILE%` en druk op Enter.
+
+⚠️ Zet je repository **niet** in een map die gesynchroniseerd wordt met OneDrive, iCloud, Dropbox of Google Drive. Die diensten en git zitten elkaar in de weg en dat geeft rare fouten. Let op: **Documenten** en **Bureaublad** worden vaak automatisch gesynchroniseerd, op Windows met OneDrive en op een Mac met iCloud. Gebruik die dus niet.
 
 ## 2.3 Clone de repository
 
@@ -33,10 +36,10 @@ Kies **één** van de twee manieren.
 
 Open een losse terminal: **Terminal** op een Mac, **Git Bash** op Windows. Nog nooit een terminal gebruikt? Lees dan eerst [1.6 Werken met de terminal](01-voorbereiding.md#16-werken-met-de-terminal).
 
-**Typ deze commando's, één per keer, en druk na elk commando op Enter.** Gebruik bij de eerste regel het pad naar **jouw** map uit 2.2, en bij de tweede regel **jouw** url uit 2.1. Het voorbeeld hieronder gaat uit van de map `Documents/projecten`.
+**Typ deze commando's, één per keer, en druk na elk commando op Enter.** Gebruik bij de tweede regel **jouw** url uit 2.1.
 
 ```bash
-cd Documents/projecten
+cd projecten
 git clone https://github.com/naam-van-organisatie/naam-van-repository.git
 cd naam-van-repository
 code .
@@ -44,7 +47,7 @@ code .
 
 Wat gebeurt er?
 
-1. `cd Documents/projecten` gaat naar de map uit 2.2. (In de terminal heet `Documenten` altijd `Documents`.)
+1. `cd projecten` gaat naar de map uit 2.2. Een losse terminal start in je persoonlijke map, dus daar staat `projecten` meteen in. Bestaat de map nog niet, maak ze dan eerst met `mkdir projecten`.
 2. `git clone ...` downloadt je repository.
 3. `cd naam-van-repository` gaat de nieuwe map binnen. Die heeft dezelfde naam als je repository.
 4. `code .` opent die map in VS Code. Het puntje betekent "de map waar ik nu sta".
