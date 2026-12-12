@@ -14,7 +14,9 @@ Een wijziging gaat door drie zones:
 
 Waarom die tussenstap? Zo kan je bijvoorbeeld drie bestanden aanpassen maar er maar twee in één commit steken, omdat die bij elkaar horen.
 
-In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [onderaan](#hetzelfde-in-vs-code).
+Bij elke handeling staat hoe je het in de terminal doet en hoe in VS Code. Onderaan vind je een [recap](#recap) om later snel iets terug te vinden.
+
+> ⚠️ **Kies per handeling één manier: de terminal óf VS Code, niet allebei.** De knoppen in VS Code voeren achter de schermen gewoon dezelfde git-commando's uit. Heb je net in de terminal gecommit, dan is er in VS Code niets meer om te committen, en omgekeerd. Doe je toch allebei, dan krijg je foutmeldingen of doe je iets twee keer.
 
 ## 3.1 Pas een bestand aan
 
@@ -45,6 +47,8 @@ git diff
 
 Regels met `-` zijn weg, regels met `+` zijn nieuw. Druk op `q` om de weergave te sluiten.
 
+In VS Code: open **Source Control** en klik op `index.html`. Je ziet de oude en nieuwe versie naast elkaar.
+
 ## 3.3 Zet de wijziging klaar (stage)
 
 ```bash
@@ -57,11 +61,15 @@ Changes to be committed:
         modified:   oefensite/index.html
 ```
 
+In VS Code: klik in **Source Control** op het **+** naast het bestand. Het bestand verhuist naar **Staged Changes**.
+
 ## 3.4 Maak de commit
 
 ```bash
 git commit -m "Vul mijn naam in op de fanpagina"
 ```
+
+In VS Code: typ de boodschap in het tekstvak boven in **Source Control** en klik op **Commit**.
 
 Controleer:
 
@@ -100,6 +108,8 @@ git add oefensite/fans.html
 git commit -m "Voeg pagina voor fans toe"
 ```
 
+In VS Code: open **Source Control**. `fans.html` staat er met een **U** (untracked). Klik op het **+** naast het bestand, typ de boodschap `Voeg pagina voor fans toe` en klik op **Commit**.
+
 ## 3.6 Meerdere bestanden in één commit
 
 1. Voeg in `index.html` in de lijst bij **Laatste nieuws** een extra `<li>` toe met een nieuwtje naar keuze.
@@ -131,6 +141,8 @@ git commit -m "Voeg nieuwtje toe en pas headerkleur aan"
 
 De tweede `git status` toont onder **Changes to be committed** exact wat er in je commit komt. Laatste kans om te controleren!
 
+In VS Code: de lijst onder **Changes** in **Source Control** is je `git status`. Controleer die, klik op het **+** naast **Changes** om alles klaar te zetten, kijk onder **Staged Changes** wat er in je commit komt, typ de boodschap en klik op **Commit**.
+
 ### Oeps: een bestand te veel klaargezet?
 
 Stel dat je per ongeluk een bestand `test.txt` mee hebt klaargezet. Zolang je nog **niet gecommit** hebt, haal je het eenvoudig terug uit de staging area:
@@ -141,6 +153,8 @@ git status
 ```
 
 Het bestand staat nu terug onder **Untracked files** (nieuw bestand) of **Changes not staged for commit** (gewijzigd bestand). Je wijzigingen zijn **niet** weg: het bestand blijft gewoon in je werkmap staan, het zit alleen niet meer in de volgende commit.
+
+In VS Code: klik in **Source Control** bij **Staged Changes** op het **−** naast het bestand. Het verhuist terug naar **Changes**.
 
 💡 `git status` helpt je zelf: onder **Changes to be committed** staat de tip `(use "git restore --staged <file>..." to unstage)`.
 
@@ -168,6 +182,8 @@ Vuistregel: maak een commit telkens je een klein, afgerond stukje werk hebt. Lie
 git restore oefensite/index.html
 ```
 
+In VS Code: klik in **Source Control** op de pijl **Discard Changes** naast het bestand.
+
 Het bestand staat terug zoals bij je laatste commit.
 
 ## Belangrijk
@@ -182,9 +198,9 @@ git status
 Your branch is ahead of 'origin/main' by 3 commits.
 ```
 
-## Hetzelfde in VS Code
+## Recap
 
-Alles uit deze stap kan je ook met knoppen in VS Code doen, in het paneel **Source Control** (het icoon met drie bolletjes en lijntjes in de linkerbalk). Probeer het gerust na de workshop eens.
+Overzicht van de handelingen uit deze stap. Handig om later snel iets op te zoeken.
 
 | Wat | In de terminal | In VS Code |
 | --- | --- | --- |

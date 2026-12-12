@@ -38,7 +38,15 @@ Elke keer dat je aan een onderdeel begint:
 7. git switch main en git pull       ← iedereen haalt de merge binnen
 ```
 
-Werk je liever met de knoppen in VS Code? Kijk dan [onderaan](#hetzelfde-in-vs-code).
+Liever via VS Code? Dezelfde cyclus:
+
+1. Klik linksonder op de branchnaam en kies `main`.
+2. **Source Control** > **···** > **Pull**.
+3. Klik linksonder op `main` > **Create new branch...**
+4. Werk, klik in **Source Control** op **+**, typ een boodschap en klik op **Commit**.
+5. Klik op **Publish Branch** (daarna volstaat **Sync Changes**).
+6. Pull request op GitHub.
+7. Linksonder terug naar `main` en **···** > **Pull**.
 
 ## 8.4 Afspraken die conflicten beperken (groep)
 
@@ -56,7 +64,7 @@ Spreek in je groep af:
 - Systeembestanden zoals `.DS_Store` of `Thumbs.db` (het bestand `.gitignore` in deze repository houdt die al buiten)
 - Enorme bestanden zoals onbewerkte video's: comprimeer afbeeldingen eerst voor het web
 
-## 8.6 Eindopdracht workshop
+## 8.6 Herhalingsoefening workshop
 
 Laat zien dat je alles beheerst. Werk in je oefenrepository:
 
@@ -68,9 +76,9 @@ Laat zien dat je alles beheerst. Werk in je oefenrepository:
 
 Als je klaar bent, toon je `git log --oneline --graph --all` aan je docent.
 
-## Hetzelfde in VS Code
+## Recap
 
-De werkcyclus uit 8.3 kan je ook volledig met knoppen in VS Code doen:
+Overzicht van de werkcyclus uit 8.3, naast elkaar. Handig om tijdens de projectweek bij de hand te houden.
 
 | Stap | In de terminal | In VS Code |
 | --- | --- | --- |

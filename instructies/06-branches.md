@@ -6,7 +6,7 @@ Tot nu toe werkte je altijd op de branch `main`. Een **branch** is een aparte li
 
 Zo kan `main` altijd een werkende versie blijven, terwijl jij of je groepsgenoten aan nieuwe onderdelen werken.
 
-In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [onderaan](#hetzelfde-in-vs-code).
+Bij elke handeling staat hoe je het in de terminal doet en hoe in VS Code. Kies per handeling **één** manier, niet allebei: VS Code voert achter de schermen dezelfde git-commando's uit (zie [stap 3](03-committen.md)). Onderaan vind je een [recap](#recap) om later snel iets terug te vinden.
 
 ## 6.1 Bekijk je branches
 
@@ -18,7 +18,7 @@ git branch
 * main
 ```
 
-Het sterretje toont op welke branch je staat.
+Het sterretje toont op welke branch je staat. In VS Code zie je dat linksonder in de blauwe statusbalk.
 
 ## 6.2 Maak een nieuwe branch
 
@@ -29,6 +29,8 @@ git switch -c nieuwe-sectie
 `-c` betekent *create*: je maakt de branch en gaat er meteen op staan.
 
 > 💡 In oudere uitleg zie je soms `git checkout -b nieuwe-sectie`. Dat doet precies hetzelfde.
+
+In VS Code: klik linksonder op de naam van de branch (`main`), kies **Create new branch...** en typ de naam.
 
 Kies een duidelijke naam zonder spaties, bijvoorbeeld `navigatie`, `footer-socials` of `merch-overzicht`.
 
@@ -50,6 +52,8 @@ Kies een duidelijke naam zonder spaties, bijvoorbeeld `navigatie`, `footer-socia
    git commit -m "Voeg sectie merch toe"
    ```
 
+   In VS Code: open **Source Control**, klik op het **+** naast **Changes** (alles klaarzetten), typ de boodschap `Voeg sectie merch toe` en klik op **Commit**.
+
 3. Voeg in `oefensite/style.css` onderaan toe:
 
    ```css
@@ -66,6 +70,8 @@ Kies een duidelijke naam zonder spaties, bijvoorbeeld `navigatie`, `footer-socia
    git commit -m "Geef sectie merch een rand"
    ```
 
+   In VS Code: op dezelfde manier, met de boodschap `Geef sectie merch een rand`.
+
 ## 6.4 Wissel tussen branches
 
 Ga terug naar `main`:
@@ -73,6 +79,8 @@ Ga terug naar `main`:
 ```bash
 git switch main
 ```
+
+In VS Code: klik linksonder op de naam van de branch en kies `main`.
 
 Kijk in `index.html`: de sectie merch is **weg**. Bekijk ook de log:
 
@@ -89,6 +97,8 @@ git switch nieuwe-sectie
 git log --oneline
 ```
 
+In VS Code: klik linksonder op `main` en kies `nieuwe-sectie`.
+
 En alles is er weer: de sectie in `index.html` en de twee commits in de log. Git verandert je bestanden mee met de branch waarop je staat. Je werk is dus nooit verloren, het zit gewoon in een andere branch.
 
 > ⚠️ Commit je wijzigingen voor je van branch wisselt. Anders weigert git soms te wisselen, of neem je onafgewerkt werk mee naar de andere branch.
@@ -101,6 +111,8 @@ Ga naar de branch waar de wijzigingen **naartoe** moeten:
 git switch main
 git merge nieuwe-sectie
 ```
+
+In VS Code: wissel linksonder naar `main`. Klik dan in **Source Control** op **···** > **Branch** > **Merge...** en kies `nieuwe-sectie`.
 
 ```
 Updating 7c1e0b2..b41d9aa
@@ -117,6 +129,8 @@ Push het resultaat:
 git push
 ```
 
+In VS Code: klik in **Source Control** op **Sync Changes**, of op **···** > **Push**.
+
 ## 6.6 Ruim de branch op
 
 De branch heeft zijn werk gedaan:
@@ -125,9 +139,11 @@ De branch heeft zijn werk gedaan:
 git branch -d nieuwe-sectie
 ```
 
-## Hetzelfde in VS Code
+In VS Code: open het Command Palette (`Ctrl+Shift+P`, Mac: `Cmd+Shift+P`) en kies **Git: Delete Branch...**.
 
-Alles uit deze stap kan je ook met knoppen in VS Code doen. Probeer het gerust na de workshop eens.
+## Recap
+
+Overzicht van de handelingen uit deze stap. Handig om later snel iets op te zoeken.
 
 | Wat | In de terminal | In VS Code |
 | --- | --- | --- |

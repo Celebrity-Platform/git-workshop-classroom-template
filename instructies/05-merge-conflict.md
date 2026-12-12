@@ -6,7 +6,7 @@ Een conflict is geen fout en er gaat niets verloren. Git stopt gewoon even en vr
 
 In deze stap veroorzaak je bewust een conflict, zodat je het rustig leert oplossen voor het in je groepsproject gebeurt.
 
-In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [onderaan](#hetzelfde-in-vs-code).
+Bij elke handeling staat hoe je het in de terminal doet en hoe in VS Code. Kies per handeling **één** manier, niet allebei: VS Code voert achter de schermen dezelfde git-commando's uit (zie [stap 3](03-committen.md)). Onderaan vind je een [recap](#recap) om later snel iets terug te vinden.
 
 ## 5.1 Start met een propere situatie
 
@@ -14,6 +14,8 @@ In deze stap werk je in de terminal. Hoe je hetzelfde in VS Code doet, lees je [
 git pull
 git status
 ```
+
+In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**. Bij **Changes** in **Source Control** mag niets meer staan.
 
 Je moet `up to date` en `working tree clean` zien. Zo niet: commit of pull eerst.
 
@@ -52,6 +54,8 @@ Je moet `up to date` en `working tree clean` zien. Zo niet: commit of pull eerst
    git commit -m "Pas tagline lokaal aan"
    ```
 
+   In VS Code: open **Source Control**, klik op het **+** naast **Changes** (alles klaarzetten), typ de boodschap `Pas tagline lokaal aan` en klik op **Commit**.
+
 ## 5.4 Pull en kijk wat er gebeurt
 
 ```bash
@@ -63,6 +67,8 @@ Auto-merging oefensite/index.html
 CONFLICT (content): Merge conflict in oefensite/index.html
 Automatic merge failed; fix conflicts and then commit the result.
 ```
+
+In VS Code: klik in **Source Control** op **···** (rechtsboven in het paneel) en kies **Pull**. VS Code meldt dat er conflicten zijn.
 
 Daar is het conflict. Kijk naar de status:
 
@@ -80,6 +86,8 @@ Unmerged paths:
 ```
 
 *Both modified*: jij en GitHub hebben allebei hetzelfde stuk aangepast.
+
+In VS Code staat het bestand in **Source Control** onder **Merge Changes**, met een **!**.
 
 ## 5.5 Lees de conflictmarkeringen
 
@@ -142,11 +150,15 @@ git commit
 
 Git heeft al een boodschap klaargezet (`Merge branch 'main' of ...`). Opent het in VS Code, sluit dan het tabblad. In vim typ je `:wq` en druk je op Enter, in nano druk je op `Ctrl+X`. Wil je liever geen editor, gebruik dan `git commit -m "Los conflict in tagline op"`.
 
+In VS Code: klik in **Source Control** op het **+** naast het bestand onder **Merge Changes**. Het tekstvak bevat al de merge-boodschap. Klik op **Commit**.
+
 Push tot slot:
 
 ```bash
 git push
 ```
+
+In VS Code: klik in **Source Control** op **Sync Changes**, of op **···** > **Push**.
 
 Bekijk de geschiedenis:
 
@@ -165,7 +177,7 @@ Doe de oefening opnieuw, zelfstandig, met de koptekst `<h1>Fanpagina</h1>`:
 1. Op GitHub: verander de `<h1>` in `Fanpagina van` gevolgd door de naam van een celebrity naar keuze. Commit.
 2. Lokaal, zonder te pullen: verander de `<h1>` in iets anders en voeg op dezelfde regel een emoji toe. Commit.
 3. Pull, en los het conflict nu op door **zelf** een nieuwe regel te schrijven die het beste van beide versies combineert. Verwijder de markeringen.
-4. `git add`, `git commit`, `git push`.
+4. `git add`, `git commit`, `git push` (of in VS Code: **+**, **Commit**, **Sync Changes**).
 
 ## 5.9 Noodrem: merge afbreken
 
@@ -174,6 +186,8 @@ Weet je echt niet meer wat je aan het doen bent tijdens een conflict? Dan kan je
 ```bash
 git merge --abort
 ```
+
+In VS Code: open het Command Palette (`Ctrl+Shift+P`, Mac: `Cmd+Shift+P`) en kies **Git: Abort Merge**.
 
 Je project staat dan terug zoals vlak voor de `git pull`. Je kan daarna rustig opnieuw beginnen.
 
@@ -185,9 +199,9 @@ Helemaal vermijden kan niet en dat hoeft ook niet. Maar je maakt het jezelf makk
 - **vaak kleine commits pusht** in plaats van één keer per dag een grote,
 - in je groep **afspreekt wie aan welk bestand of onderdeel werkt**.
 
-## Hetzelfde in VS Code
+## Recap
 
-Alles uit deze stap kan je ook met knoppen in VS Code doen, vooral in het paneel **Source Control**. Probeer het gerust na de workshop eens.
+Overzicht van de handelingen uit deze stap. Handig om later snel iets op te zoeken.
 
 | Wat | In de terminal | In VS Code |
 | --- | --- | --- |
