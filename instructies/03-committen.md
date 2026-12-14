@@ -20,7 +20,7 @@ Bij elke handeling staat hoe je het in de terminal doet en hoe in VS Code. Onder
 
 ## 3.1 Pas een bestand aan
 
-1. Open `oefensite/index.html`.
+1. Open `oefenwebsite/index.html`.
 2. Zoek de regel `<p>Deze pagina is gemaakt door: NAAM</p>`.
 3. Vervang `NAAM` door je eigen naam en sla op (`Ctrl+S`, Mac: `Cmd+S`).
 
